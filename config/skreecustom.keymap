@@ -79,6 +79,13 @@
             bindings = <&bl BL_TOG>;
             key-positions = <33 54 51>;
         };
+
+        CtlAltDel {
+            bindings = <&kp LC(LA(DELETE))>;
+            key-positions = <26 29 56>;
+            timeout-ms = <500>;
+            layers = <0>;
+        };
     };
 
     keymap {
@@ -86,18 +93,18 @@
 
         letters {
             bindings = <
-&kp ESC    &kp N1  &kp N2  &kp N3          &kp N4        &kp N5      &none               &kp N6         &kp N7             &kp N8         &kp N9   &kp N0         &kp MINUS
-&kp GRAVE  &kp Q   &kp W   &kp F           &kp P         &kp G                           &kp J          &kp L              &kp U          &kp Y    &kp SEMICOLON  &kp LBKT
-&kp EQUAL  &kp A   &kp R   &kp S           &kp T         &kp D                &kp RC(M)  &kp H          &kp N              &kp E          &kp I    &kp O          &kp SQT
-&mo 2      &kp Z   &kp X   &kp C           &kp V         &kp B       &none               &kp K          &kp M              &kp COMMA      &kp DOT  &kp FSLH       &kp BSLH
-                                           &lt 1 ENTER   &kp DELETE                      &kp BACKSPACE  &lt 1 SPACE
-                           &kp LEFT_SHIFT  &kp LEFT_GUI                                                 &kp RIGHT_CONTROL  &kp RIGHT_ALT
+&kp ESC    &kp N1  &kp N2  &kp N3          &kp N4            &kp N5      &none               &kp N6         &kp N7         &kp N8         &kp N9   &kp N0         &kp MINUS
+&kp GRAVE  &kp Q   &kp W   &kp F           &kp P             &kp G                           &kp J          &kp L          &kp U          &kp Y    &kp SEMICOLON  &kp LBKT
+&kp EQUAL  &kp A   &kp R   &kp S           &kp T             &kp D                &kp RC(M)  &kp H          &kp N          &kp E          &kp I    &kp O          &kp SQT
+&mo 2      &kp Z   &kp X   &kp C           &kp V             &kp B       &none               &kp K          &kp M          &kp COMMA      &kp DOT  &kp FSLH       &kp BSLH
+                                           &lt 1 ENTER       &kp DELETE                      &kp BACKSPACE  &lt 1 SPACE
+                           &kp LEFT_SHIFT  &kp LEFT_CONTROL                                                 &kp RIGHT_GUI  &kp RIGHT_ALT
             >;
 
             sensor-bindings =
-                <&inc_dec_kp LEFT RIGHT>,
+                <&inc_dec_kp RIGHT LEFT>,
                 <&inc_dec_kp TAB LS(TAB)>,
-                <&inc_dec_kp UP_ARROW DOWN>;
+                <&inc_dec_kp DOWN DOWN>;
 
             label = "Letters";
         };

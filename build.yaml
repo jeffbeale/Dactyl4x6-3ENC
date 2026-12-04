@@ -29,3 +29,4 @@ include:
     shield: skreecustom_left
     snippet: zmk-usb-logging
     artifact-name: skreecustom_left_debug
+    cmake-args: -DCONFIG_BT_SMP_LOG_LEVEL_DBG=y

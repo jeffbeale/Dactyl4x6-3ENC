@@ -24,3 +24,8 @@ include:
     shield: skreecustom_right
 #  - board: seeeduino_xiao_ble
 #    shield: settings_reset 
+
+  - board: seeeduino_xiao_ble
+    shield: skreecustom_left
+    snippet: zmk-usb-logging
+    artifact-name: skreecustom_left_debug

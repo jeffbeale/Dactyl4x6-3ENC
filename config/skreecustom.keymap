@@ -76,7 +76,7 @@
         };
 
         BluetoothProfileClear {
-            bindings = <&bt BT_CLR>;
+            bindings = <&bt BT_CLR_ALL>;
             key-positions = <51 0 42>;
             timeout-ms = <500>;
         };
